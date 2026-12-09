@@ -21,7 +21,7 @@
     "focus_mode_hours": 1.0,
     "rewarded_daily_cap": 3,
     "support_modal_title": "Support Motionary",
-    "support_modal_message": "Watch a short ad to support Motionary and keep all workout routines, exercises, and pose guides 100% free.",
+    "support_modal_message": "Watch a short ad to support Motionary and keep all workout routines, exercises, and pose guides completely free.",
     "support_modal_cta": "Watch Ad to Support"
   },
   "taptide": {
@@ -51,7 +51,7 @@
       "memory": true,
       "math": true
     },
-    "daily_puzzle_order": ["memory", "word", "sudoku"],
+    "daily_puzzle_order": ["memory", "word", "sudoku", "math"],
     "practice_mode_enabled": true,
     "math_challenge_enabled": true,
     "hints_enabled": true,
@@ -72,7 +72,7 @@
     "focus_mode_hours": 1.0,
     "rewarded_daily_cap": 3,
     "support_modal_title": "Support DailyBrain",
-    "support_modal_message": "Watch a short video to support DailyBrain development and keep daily brain workouts 100% free.",
+    "support_modal_message": "Watch a short video to support DailyBrain development and keep daily brain workouts completely free.",
     "support_modal_cta": "Watch Ad to Support"
   }
 }
