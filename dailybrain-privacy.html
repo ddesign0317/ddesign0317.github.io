@@ -54,7 +54,7 @@
           "name": "DailyBrain",
           "operatingSystem": "ANDROID",
           "applicationCategory": "GameApplication",
-          "description": "Daily brain training puzzle app featuring Word, Sudoku, Memory, and Math challenges with XP progression and adaptive difficulty.",
+          "description": "Casual daily brain games and logic puzzles featuring Word, 4x4/6x6 Mini Sudoku, Memory, and Math challenges with streaks and Practice Mode.",
           "offers": {
             "@type": "Offer",
             "price": "0",
@@ -94,6 +94,44 @@
           "isPartOf": {
             "@id": "https://hdapps07.com/#website"
           }
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://hdapps07.com/dailybrain-privacy.html#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "What daily brain games are included in DailyBrain?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DailyBrain includes Word Builder Honeycomb (7-letter anagrams), Quick Deductive Mini Sudoku (4x4 and 6x6 grids), Memory Matrix (visual pattern recall), and Math Sprint (60-second mental math rounds)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can I play DailyBrain offline?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. All four core puzzle games, generators, and dictionaries run locally offline on your device. An internet connection is only used for ads and optional rewarded hints or 1-hour ad-free Focus Mode."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Do I need an account or login?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. There is no account, login, or sign-up required. Scores, streaks, and Brain XP are stored privately on your device using SQLite."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "What ad formats does DailyBrain show?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DailyBrain uses age-appropriate Google AdMob ads: banner ads and capped exit interstitial ads for teen and adult profiles (reduced ad surfaces for child profiles), plus optional rewarded video ads to unlock hints or 1-hour ad-free Focus Mode."
+              }
+            }
+          ]
         }
       ]
     }
@@ -510,13 +548,13 @@
     <p><strong>Encryption in Transit:</strong> All data collected and transmitted off your device by these SDKs is encrypted in transit using industry-standard HTTPS / TLS protocols.</p>
 
     <h2>3. Advertising and Consent (Google AdMob)</h2>
-    <p>We use <strong>Google AdMob</strong> (`react-native-google-mobile-ads`) to show ads that support the app and keep it free:</p>
+    <p>We use <strong>Google AdMob</strong> (<code>google_mobile_ads</code>) to show age-appropriate ads that support ongoing development:</p>
     <ul>
-      <li><strong>Banner ads</strong> on the Home and Results screens</li>
-      <li><strong>Rewarded ad</strong> &mdash; only when you choose to watch one to unlock an extra hint or double a puzzle's XP</li>
-      <li><strong>Rewarded interstitial ad</strong> &mdash; only when you choose to support the app (heart button)</li>
+      <li><strong>Banner ads</strong> on the Home and Results screens (disabled for child/unknown age profiles)</li>
+      <li>Capped <strong>exit interstitial ads</strong> for teen and adult profiles only (disabled for child/unknown age profiles)</li>
+      <li>Optional <strong>rewarded video ads</strong> &mdash; only when you choose to unlock a puzzle hint, 1-hour ad-free Focus Mode, or support the app</li>
     </ul>
-    <p>No ads are shown during active puzzle gameplay, during tutorials, while a puzzle is paused, or on the splash screen.</p>
+    <p>No ads interrupt active puzzle gameplay, tutorials, paused puzzles, or the splash screen.</p>
     <p>Google AdMob collects and shares <strong>Device or other IDs</strong> (including the Android Advertising ID `AD_ID`), IP address (approximate location), device information, and ad interaction data in order to select, personalize (where consented), and measure ads, and to detect fraud. Where required, the app asks for your consent using Google's <strong>User Messaging Platform (UMP)</strong>. You can review or change that choice at any time in <strong>Settings &rarr; Privacy Options</strong>. You can also reset, delete, or opt out of your Advertising ID in your Android device settings:</p>
     <ul>
       <li>Android: <strong>Settings &rarr; Google &rarr; All services &rarr; Ads &rarr; Reset advertising ID</strong> or <strong>Delete advertising ID</strong> (or <em>Opt out of Ads Personalization</em>)</li>
@@ -536,7 +574,7 @@
       <li><strong>Google AdMob (Google Mobile Ads SDK)</strong> &mdash; serves advertisements; collects and shares Device or other IDs, Approximate location, App interactions, and Diagnostics</li>
       <li><strong>Google Firebase Analytics</strong> &mdash; aggregated usage analytics; collects Device or other IDs, App interactions, and Approximate location</li>
       <li><strong>Google Firebase Crashlytics</strong> &mdash; crash reports and diagnostic data; collects Crash logs, Diagnostics, and Device or other IDs (Firebase Installation ID)</li>
-      <li><strong>Expo / React Native</strong> &mdash; application framework</li>
+      <li><strong>Flutter</strong> &mdash; application framework</li>
     </ul>
     <p>These services process data under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>. DailyBrain also periodically requests a small public version file over HTTPS to check for app updates.</p>
 
@@ -568,6 +606,14 @@
     <p>DailyBrain is developed by HDApps.</p>
     <p>For questions or requests about this privacy policy or your data, contact:
     <a href="mailto:support@hdapps07.com">support@hdapps07.com</a></p>
+
+    <h2 id="faq">11. Frequently Asked Questions</h2>
+    <ul>
+      <li><strong>What daily brain games are included in DailyBrain?</strong> DailyBrain includes Word Builder Honeycomb (7-letter anagrams), Quick Deductive Mini Sudoku (4x4 and 6x6 grids), Memory Matrix (visual pattern recall), and Math Sprint (60-second mental math rounds).</li>
+      <li><strong>Can I play DailyBrain offline?</strong> Yes. All four core puzzle games, generators, and dictionaries run locally offline on your device. An internet connection is only used for ads and optional rewarded hints or 1-hour ad-free Focus Mode.</li>
+      <li><strong>Do I need an account or login?</strong> No. There is no account, login, or sign-up required. Scores, streaks, and Brain XP are stored privately on your device using SQLite.</li>
+      <li><strong>What ad formats does DailyBrain show?</strong> DailyBrain uses age-appropriate Google AdMob ads: banner ads and capped exit interstitial ads for teen and adult profiles (reduced ad surfaces for child profiles), plus optional rewarded video ads to unlock hints or 1-hour ad-free Focus Mode.</li>
+    </ul>
 
     <div class="bottom-cta">
         <h3>Ready to Train Your Brain Today?</h3>
@@ -606,7 +652,7 @@
                 <span>@hdapps07</span>
             </a>
         </div>
-        <div class="copy">&copy; 2026 HDApps. All rights reserved.</div>
+        <div class="copy">&copy; 2027 HDApps. All rights reserved.</div>
     </footer>
 </main>
 

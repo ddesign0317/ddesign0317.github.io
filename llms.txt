@@ -1,0 +1,30 @@
+# HDApps
+
+> Privacy-first Android apps with no account required — built by HDApps (https://hdapps07.com). All user logs, habits, and game scores are stored locally on the device.
+
+## Apps
+
+- **Motionary: Gym Workout Planner** (`com.unithandy.motionary`)
+  - Play Store: https://play.google.com/store/apps/details?id=com.unithandy.motionary
+  - Privacy Policy & FAQ: https://hdapps07.com/motionary-privacy.html
+  - Features: Structured gym & home workout planner (PPL, Upper/Lower, Full Body), fast set logging, rest timer, 640+ animated 3D exercise guides, swipeable Exercise Reels, toggleable form cues, 10-min Quick workout, Monthly Sessions packs, and 1RM calculator.
+  - Connectivity & Storage: Workout logs, rest timer, and history work offline on-device. Animated 3D exercise demos and Exercise Reels stream over the internet. No account or subscription required.
+  - Monetization: Google AdMob banner ads (bottom bar and rest timer), native ads in Exercise Reels, capped post-workout interstitial ads, and optional 1-hour ad-free Focus Mode via a rewarded video ad.
+
+- **DailyBrain: Daily Brain Games** (`com.dailybrain.app`)
+  - Play Store: https://play.google.com/store/apps/details?id=com.dailybrain.app
+  - Privacy Policy & FAQ: https://hdapps07.com/dailybrain-privacy.html
+  - Features: 4-minute daily casual puzzle games — Word Builder Honeycomb (7-letter anagrams), Quick Deductive Mini Sudoku (4x4 and 6x6 grids), Memory Matrix (visual pattern recall), and Math Sprint (60-second mental math), plus Daily Challenges, Streak Shields, and Practice Mode.
+  - Connectivity & Storage: Core puzzle generation, grids, and dictionaries run locally offline on-device with SQLite storage. No account or subscription required.
+  - Monetization: Age-appropriate Google AdMob ads (banner ads and capped exit interstitials for teen/adult profiles; reduced surfaces for child profiles) plus optional rewarded video ads for hints or 1-hour ad-free Focus Mode.
+
+- **TapTide** (`com.unithandy.taptide`)
+  - Play Store: https://play.google.com/store/apps/details?id=com.unithandy.taptide
+  - Privacy Policy: https://hdapps07.com/taptide-privacy.html
+  - Features: One-tap offline daily routine and habit tracker with streaks, badges, and local reminders. No account required.
+
+## Support & Policies
+- Website: https://hdapps07.com/
+- All Privacy Policies: https://hdapps07.com/privacy.html
+- Terms of Service: https://hdapps07.com/terms.html
+- Contact: support@hdapps07.com
